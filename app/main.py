@@ -7,4 +7,4 @@ app.include_router(user_router)
 
 @app.get("/")
 def root():
-    return {"message": "Barbershop SaaS rodando 🚀"}
+    return {"message": "Barbearia SaaS rodando 🚀"}
